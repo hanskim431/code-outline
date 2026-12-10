@@ -1,0 +1,13 @@
+﻿{
+  "$schema": "http://json.schemastore.org/vsix-publish",
+  "categories": [ "coding" ],
+  "identity": {
+    "internalName": "CodeOutline"
+  },
+  "overview": "overview.md",
+  "priceCategory": "free",
+  "publisher": "kimhans",
+  "private": false,
+  "qna": true,
+  "repo": "https://github.com/hanskim431/code-outline"
+}

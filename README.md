@@ -59,6 +59,7 @@ VS 확장 개발 워크로드 없이 NuGet(Microsoft.VSSDK.BuildTools)으로 빌
 
 | 버전 | 변경 내용 |
 |---|---|
+| 1.0.15 | 마켓플레이스 준비: 아이콘·미리보기 이미지, 영문 설명, 라이선스·태그·저장소 주소를 매니페스트에 추가 |
 | 1.0.14 | 상자 선택 → 다중 커서 기능(1.0.6에서 추가)을 제거하고 Code Edit Plus로 옮김 · README 상단에 단축키 표 추가 |
 | 1.0.13 | Ctrl+클릭을 접기/펼치기 토글로 변경, region 항목도 토글 (안쪽에 접힌 메서드가 있어도 region 자체를 접음) |
 | 1.0.12 | 접기를 트리플클릭 대신 Ctrl+클릭으로 변경 |
@@ -91,6 +92,13 @@ dotnet run --project tests\OutlineDump -c Release -- "<파일.cs>" [커서줄]
 | `ActiveViewTracker.cs` | 마지막으로 포커스된 편집기 추적 (MEF) |
 | `CodeOutlinePackage.cs/.vsct` | 패키지, 보기 > 다른 창 메뉴 |
 
+## 마켓플레이스 게시
+
+`marketplace/` 폴더에 게시용 파일이 있습니다: `overview.md`(마켓 소개 페이지, 영문), `publishManifest.json`(VsixPublisher 설정).
+
+- 웹: [marketplace.visualstudio.com/manage](https://marketplace.visualstudio.com/manage) → 게시자 `kimhans` → New extension → Visual Studio → VSIX 업로드, 소개에 `overview.md` 내용 붙여넣기
+- 명령줄: `VsixPublisher.exe publish -payload <VSIX> -publishManifest marketplace\publishManifest.json -personalAccessToken <Azure DevOps PAT>`
+  (VsixPublisher.exe는 Microsoft.VSSDK.BuildTools NuGet 패키지의 `tools\vssdk\bin` 안에 있음)
 ## 라이선스
 
 MIT. [LICENSE](LICENSE) 참고.

@@ -1,9 +1,15 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
   <Metadata>
-    <Identity Id="CodeOutline.06766814-3ded-4f10-9191-77291d7a0973" Version="1.0.14" Language="en-US" Publisher="kimhans" />
+    <Identity Id="CodeOutline.06766814-3ded-4f10-9191-77291d7a0973" Version="1.0.15" Language="en-US" Publisher="kimhans" />
     <DisplayName>Code Outline</DisplayName>
-    <Description xml:space="preserve">VS Code 개요처럼 가벼운 C# 개요 창. #region 트리, 파라미터 표시, 클릭 이동, 필터, 커서 따라가기.</Description>
+    <Description xml:space="preserve">A lightweight, always-visible C# outline tool window, like the Outline view in VS Code: #region tree, method parameters and member types, click to navigate, double-click to select a whole member, Ctrl+click to fold it, filter, follow cursor and sort.</Description>
+    <MoreInfo>https://github.com/hanskim431/code-outline</MoreInfo>
+    <License>LICENSE.txt</License>
+    <ReleaseNotes>https://github.com/hanskim431/code-outline/releases</ReleaseNotes>
+    <Icon>Resources\Icon.png</Icon>
+    <PreviewImage>Resources\Preview.png</PreviewImage>
+    <Tags>outline;region;navigation;structure;C#;code map;document outline</Tags>
   </Metadata>
   <Installation>
     <InstallationTarget Id="Microsoft.VisualStudio.Community" Version="[16.0, 17.0)" />
