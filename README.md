@@ -1,4 +1,4 @@
-# Code Outline (VS 2019 확장)
+﻿# Code Outline (VS 2019 확장)
 
 VS Code의 "개요"처럼 가벼운 C# 개요 창입니다. CodeMaid Spade 대신 쓰려고 만들었습니다.
 
@@ -59,7 +59,7 @@ VS 확장 개발 워크로드 없이 NuGet(Microsoft.VSSDK.BuildTools)으로 빌
 
 | 버전 | 변경 내용 |
 |---|---|
-| 1.0.14 | 상자 선택 → 다중 커서 기능(1.0.6에서 추가)을 제거하고 Mouse Select Plus 0.4.0(현 Code Edit Plus)으로 옮김 · README 상단에 단축키 표 추가 |
+| 1.0.14 | 상자 선택 → 다중 커서 기능(1.0.6에서 추가)을 제거하고 Code Edit Plus로 옮김 · README 상단에 단축키 표 추가 |
 | 1.0.13 | Ctrl+클릭을 접기/펼치기 토글로 변경, region 항목도 토글 (안쪽에 접힌 메서드가 있어도 region 자체를 접음) |
 | 1.0.12 | 접기를 트리플클릭 대신 Ctrl+클릭으로 변경 |
 | 1.0.11 | 더블클릭 토글을 되돌림: 더블클릭은 항상 펼치고 전체 선택, 접기는 다시 트리플클릭 |
